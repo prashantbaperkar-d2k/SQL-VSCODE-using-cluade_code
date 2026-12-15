@@ -4,6 +4,7 @@ CREATE TABLE Teachers
     TeacherName VARCHAR(100),
     Age INT,
     Experience INT,
-    Salary INT
+    Salary INT,
+    TeacherMail VARCHAR(255)
 );
 GO
