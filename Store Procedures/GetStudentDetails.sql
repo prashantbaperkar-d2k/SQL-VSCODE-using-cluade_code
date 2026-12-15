@@ -8,7 +8,8 @@ BEGIN
         Age,
         ClassID,
         Marks,
-        RollNumber
+        RollNumber,
+        StudentMail
     FROM Students
 END;
 GO

@@ -6,7 +6,8 @@ CREATE TABLE Students
     Age INT,
     ClassID INT,
     Marks INT,
-    RollNumber INT
+    RollNumber INT,
+    StudentMail VARCHAR(255)
 );
 GO
 
